@@ -86,7 +86,7 @@ In `generator.py`, set three inputs:
 
 
 
-Make sure that template.xlsx is closed during the generation process as it will not work if its open.
+Make sure that template.xlsx is closed during the generation process as it will not work if it's open.
 
 ## Possible future updates
 
